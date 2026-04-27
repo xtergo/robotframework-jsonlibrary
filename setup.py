@@ -22,6 +22,7 @@ setup(
     packages=["JSONLibrary"],
     package_dir={"robotframework-jsonlibrary": "JSONLibrary"},
     install_requires=requirements,
+    python_requires=">=3.10",
     include_package_data=True,
     keywords="testing robotframework json jsonschema jsonpath",
     classifiers=[
@@ -30,6 +31,10 @@ setup(
         "Topic :: Software Development :: Testing",
         "License :: Public Domain",
         "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
         "Framework :: Robot Framework :: Library",
     ],
 )
